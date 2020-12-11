@@ -1,1 +1,1 @@
-webpack 5 实战 02.特征
+> 基于 webpack 5 新特征实现
