@@ -4,7 +4,7 @@
 + [webpack 5 实战 01.起步](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98---01.%E8%B5%B7%E6%AD%A5) - webpack5 构建如果 从0到1 实现 js构建
 + [webpack 5 实战 02.特征](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98-02.%E7%89%B9%E5%BE%81) - 基于 webpack 5 新特征实现编译
 + [webpack 5 实战 03.拓展](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98-03.%E6%8B%93%E5%B1%95) - 基于现有的体系 如何插拔式实现 vue react svelte 等编译
-+ [webpack 5 实战 04.组合](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98-04.%E7%BB%84%E5%90%88) - 如果封装成 cli,统一构建环境
++ [webpack 5 实战 04.组合](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98-04.%E7%BB%84%E5%90%88) - 封装 cli,统一构建环境
  
 ## 📋 结构
 ```
@@ -50,7 +50,7 @@
 - [`webpack`](https://github.com/webpack/webpack)
 - [`webpack-cli`](https://github.com/webpack/webpack-cli) - webpack 命令行
 - [`webpack-dev-server`](https://github.com/webpack/webpack-dev-server) - webpack 开发服务
-- [`ebpack-chain`](https://github.com/neutrinojs/webpack-chain) - webpack 灵活配置 `可以实现插件化配置`
+- [`webpack-chain`](https://github.com/neutrinojs/webpack-chain) - webpack 灵活配置 `可以实现插件化配置`
 - [`cross-env`](https://github.com/kentcdodds/cross-env) - 跨平台环境命令
 - [`webpackbar`](https://github.com/nuxt-contrib/webpackbar) - Nuxt webpack 进度显示插件
 ### Babel
