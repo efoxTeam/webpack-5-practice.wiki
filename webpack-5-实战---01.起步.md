@@ -1,10 +1,4 @@
  > 本系列文章主要 由浅入深 介绍如利用 webpack 5、babel、sass、postcss、webapck-chain 等模块、库实现生产项目构建的实战
-
-## 🧳 目录
-+ [webpack 5 实战 01.起步](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98---01.%E8%B5%B7%E6%AD%A5) - webpack5 构建如果 从0到1 实现 js构建
-+ [webpack 5 实战 02.特征](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98-02.%E7%89%B9%E5%BE%81) - 基于 webpack 5 新特征实现编译
-+ [webpack 5 实战 03.拓展](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98-03.%E6%8B%93%E5%B1%95) - 基于现有的体系 如何插拔式实现 vue react svelte 等编译
-+ [webpack 5 实战 04.组合](https://github.com/efoxTeam/webpack-5-practice/wiki/webpack-5-%E5%AE%9E%E6%88%98-04.%E7%BB%84%E5%90%88) - 封装 cli,统一构建环境
  
 ## 📋 结构
 ```
